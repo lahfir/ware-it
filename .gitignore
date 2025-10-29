@@ -1,0 +1,39 @@
+# Environment Variables
+.env
+backend/.env
+*.env
+
+# Backend
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/venv/
+backend/env/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Xcode
+ware-it/**/*.xcuserstate
+ware-it/**/xcuserdata/
+ware-it/**/.DS_Store
+ware-it/**/build/
+ware-it/**/DerivedData/
+ware-it/**/*.moved-aside
+ware-it/**/*.pbxuser
+ware-it/**/*.mode1v3
+ware-it/**/*.mode2v3
+ware-it/**/*.perspectivev3
+*.log
+build.log
+
+# Swift
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+.cursor/
